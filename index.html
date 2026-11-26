@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Websites &amp; ads for local businesses | CollabStudio</title>
+<meta name="description" content="CollabStudio builds your website and runs your ads. Three affordable packages, based on your monthly ad spend.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f2f0e7;--paper2:#e7e2d5;--ink:#181a17;--muted:#5f635c;--line:#d4d6ca;--lime:#dce87a;--rust:#bb512c;--shell:1328px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hanken Grotesk",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+svg{display:block}
+.shell{width:min(var(--shell),100% - 48px);margin-inline:auto}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+h1,h2,h3{font-weight:850;line-height:.9;letter-spacing:-.055em;text-transform:uppercase}
+h2 em,h1 em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:450;text-transform:none;letter-spacing:-.03em}
+.arrow{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* header */
+.mast{background:var(--lime);border-bottom:1px solid var(--ink);position:sticky;top:0;z-index:20}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:96px}
+.wordmark{font-size:34px;font-weight:850;letter-spacing:-.06em}
+.mast nav{display:flex;align-items:center;gap:36px;font-size:14px;font-weight:600}
+.mast nav a:not(.nav-contact):hover{text-decoration:underline;text-underline-offset:4px}
+.nav-contact,.hx-btn{background:var(--ink);color:var(--paper);font-weight:700;font-size:15px;letter-spacing:-.01em;padding:17px 24px;display:inline-flex;align-items:center;gap:14px;border:1px solid var(--ink);transition:.2s}
+.nav-contact{padding:12px 22px}
+.nav-contact:hover,.hx-btn:hover{background:transparent;color:var(--ink)}
+.hx-btn-ghost{font-weight:700;font-size:15px;padding:17px 24px;border:1px solid var(--ink);transition:.2s}
+.hx-btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.menu-toggle{display:none;background:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+
+/* hero */
+.ed-opening{background:var(--lime);padding-bottom:56px}
+.ed-issue-line{border-bottom:1px solid var(--ink);padding:12px 0;font-size:11px;font-weight:600;letter-spacing:.1em}
+.ed-opening h1{font-size:clamp(72px,10.3vw,150px);font-weight:900;line-height:.88;letter-spacing:-.072em;margin-top:44px}
+.ed-opening h1 span.dot{color:var(--rust)}
+.ed-hero-lede{display:flex;justify-content:space-between;align-items:flex-end;gap:48px;margin-top:56px;flex-wrap:wrap}
+.ed-hero-lede>p{font-size:20px;max-width:440px;line-height:1.4;letter-spacing:-.01em}
+.hx-hero-side{display:flex;flex-direction:column;align-items:flex-end;gap:28px}
+.hx-actions{display:flex;gap:12px}
+.hx-hero-proof{text-align:right;font-size:16px}
+.hx-hero-proof .q{display:block;font-family:Fraunces,serif;font-style:italic;font-size:22px;letter-spacing:-.02em}
+.ed-cover{display:grid;grid-template-columns:1fr 340px;margin-top:56px;background:var(--rust);min-height:460px;overflow:hidden}
+.ed-stage{position:relative;display:grid;place-items:center;padding:40px;background:linear-gradient(110deg,#d86a3a,#bb512c 55%,#a24323)}
+.monitor{width:min(640px,100%);background:#111;border-radius:10px;padding:10px;box-shadow:0 40px 80px -20px rgba(0,0,0,.55)}
+.monitor .scr{background:var(--paper);border-radius:3px;aspect-ratio:16/9;padding:18px 22px;display:grid;grid-template-columns:1.1fr 1fr;gap:18px;overflow:hidden}
+.scr b{display:block;font-size:34px;line-height:.92;font-weight:850;letter-spacing:-.06em}
+.scr b i{font-family:Fraunces,serif;font-weight:450;letter-spacing:-.03em}
+.scr small{display:block;font-size:9px;margin-top:10px;color:var(--muted);max-width:180px;line-height:1.4}
+.scr .pill{display:inline-block;margin-top:12px;background:var(--ink);color:var(--paper);font-size:9px;font-weight:700;padding:6px 10px}
+.scr .ph{background:linear-gradient(160deg,#9fb36a,#5c7a47);position:relative}
+.scr .ph:after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.25))}
+.monitor-foot{width:70px;height:46px;background:#2a2a2a;margin:0 auto;clip-path:polygon(25% 0,75% 0,100% 100%,0 100%)}
+.ed-cover-detail{background:var(--ink);color:var(--paper);padding:32px;display:flex;flex-direction:column}
+.ed-cover-detail .eyebrow{color:#d4d9c6;font-size:9px}
+.ed-cover-detail h2{font-size:29px;line-height:.98;margin-top:20px;letter-spacing:-.035em}
+.ed-cover-detail h2 em{font-size:35px;display:block;margin-top:4px;letter-spacing:-.02em}
+.ed-cover-lede{margin-top:auto;font-size:15px;line-height:1.4;color:#d4d9c6}
+.ed-cover-note{display:flex;justify-content:space-between;align-items:center;margin-top:30px;font-size:12px}
+.ed-cover-note .ico{border:1px solid var(--paper);width:30px;height:30px;display:grid;place-items:center}
+.ed-cover-note .ico svg{width:14px;height:14px}
+.ed-cover-caption{display:flex;justify-content:space-between;margin-top:14px;font-size:12px;font-weight:500}
+
+/* strip */
+.mo-strip{background:var(--ink);color:var(--paper);padding:56px 0 20px}
+.mo-strip svg{width:min(1440px,100%);margin:0 auto}
+.mo-strip .ln{fill:none;stroke:var(--paper);stroke-width:1.4;opacity:.9}
+.mo-strip .soft{opacity:.4}
+.mo-strip .fill{fill:var(--lime);stroke:none}
+.mo-strip .lbl{font:600 11px "Hanken Grotesk";letter-spacing:.12em;fill:var(--paper);opacity:.6}
+.mo-strip .sign{font:850 32px "Hanken Grotesk";letter-spacing:-.06em;fill:var(--ink)}
+.mo-strip .stroke-ink{stroke:var(--ink)}
+
+/* section head */
+.re-section-head{display:grid;grid-template-columns:1fr 1.3fr;column-gap:48px;align-items:end;margin-bottom:56px}
+.re-section-head .eyebrow{grid-column:1/-1;margin-bottom:24px}
+.re-section-head h2{font-size:clamp(44px,5.4vw,78px)}
+.re-section-head p:not(.eyebrow){font-size:18px;color:var(--muted);max-width:460px;justify-self:end;line-height:1.4}
+
+/* proof/results */
+.hx-proof{background:var(--paper2);padding:120px 0}
+.hx-proof-grid{display:grid;grid-template-columns:.8fr 1.7fr .9fr;gap:48px;align-items:start}
+.hx-proof-head h2{font-size:clamp(40px,4.6vw,66px);margin-top:20px}
+.hx-quote blockquote{font-size:clamp(20px,2vw,27px);line-height:1.28;letter-spacing:-.025em;font-weight:500}
+.hx-quote mark{background:var(--lime);color:inherit;padding:0 4px}
+.hx-quote figcaption{margin-top:28px;font-size:14px;display:grid;gap:2px}
+.hx-quote-side blockquote{font-family:Fraunces,serif;font-style:italic;font-size:26px;font-weight:450}
+.hx-quote-side{border-left:1px solid var(--ink);padding-left:32px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:90px;border-top:1px solid var(--ink)}
+.stats div{padding:28px 28px 0 0}
+.stats strong{display:block;font-size:clamp(54px,7vw,104px);font-weight:900;letter-spacing:-.07em;line-height:.9}
+.stats span{display:block;margin-top:12px;font-size:14px;color:var(--muted);max-width:240px}
+
+/* statement */
+.hx-statement{padding:140px 0}
+.hx-statement .eyebrow{margin-bottom:32px}
+.hx-statement-text{font-size:clamp(32px,4.4vw,64px);font-weight:780;line-height:1.02;letter-spacing:-.05em;max-width:1200px}
+.hx-statement-text em{font-family:Fraunces,serif;font-weight:450;letter-spacing:-.03em;color:var(--rust)}
+
+/* services */
+.re-services{padding:40px 0 140px}
+.re-service{display:grid;grid-template-columns:90px 1fr 1.1fr 40px;gap:32px;align-items:center;padding:36px 0;border-top:1px solid var(--ink);transition:.25s}
+.re-service:last-child{border-bottom:1px solid var(--ink)}
+.re-service:hover{background:var(--lime);padding-inline:20px}
+.re-index{font-size:13px;font-weight:600;letter-spacing:.08em}
+.re-service h3{font-size:clamp(28px,2.7vw,38px);line-height:1;letter-spacing:-.055em;font-weight:750;text-transform:none}
+.re-service p{color:var(--muted);font-size:16px;max-width:440px}
+.re-service:hover p{color:var(--ink)}
+
+/* pricing */
+.pricing{background:var(--paper);padding:20px 0 140px}
+.price-note{font-size:14px;color:var(--muted);margin-top:28px;max-width:720px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--ink)}
+.tier{padding:36px 34px 38px;display:flex;flex-direction:column;border-right:1px solid var(--ink);position:relative;background:var(--paper)}
+.tier:last-child{border-right:0}
+.tier.feat{background:var(--ink);color:var(--paper)}
+.tier .tag{position:absolute;top:0;right:0;background:var(--lime);color:var(--ink);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px}
+.tier .n{font-size:13px;font-weight:600;letter-spacing:.08em}
+.tier h3{font-size:46px;margin-top:22px;letter-spacing:-.06em}
+.tier .for{font-size:15px;color:var(--muted);margin-top:10px;min-height:46px}
+.tier.feat .for{color:#c9cdbd}
+.tier .cap{margin-top:30px;padding-top:24px;border-top:1px solid currentColor;border-color:rgba(128,128,120,.45)}
+.tier .cap small{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.7;display:block}
+.tier .cap strong{font-size:56px;font-weight:900;letter-spacing:-.07em;line-height:1;display:block;margin-top:6px}
+.tier .cap strong span{font-size:16px;font-weight:600;letter-spacing:-.01em;opacity:.7}
+.tier .fee{font-size:15px;margin-top:10px;font-weight:600}
+.tier ul{margin:28px 0 34px;display:grid;gap:12px;font-size:15px}
+.tier li{display:grid;grid-template-columns:18px 1fr;gap:10px}
+.tier li:before{content:"";width:8px;height:8px;background:var(--rust);margin-top:8px}
+.tier.feat li:before{background:var(--lime)}
+.tier .hx-btn{margin-top:auto;justify-content:space-between}
+.tier.feat .hx-btn{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.tier.feat .hx-btn:hover{background:transparent;color:var(--lime)}
+
+/* process */
+.hx-process{background:var(--ink);color:var(--paper);padding:130px 0}
+.hx-process .re-section-head p:not(.eyebrow){color:#c9cdbd}
+.hx-process h2 em{color:var(--lime)}
+.hx-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(242,240,231,.4);counter-reset:s}
+.hx-step{padding:44px 26px 0 0;position:relative}
+.hx-step:before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;background:var(--lime)}
+.hx-step-n{font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--lime)}
+.hx-step h3{font-size:32px;margin:18px 0 10px;text-transform:none;letter-spacing:-.055em;line-height:1}
+.hx-step-meta{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#a9ae9d;margin-bottom:16px}
+.hx-step p:last-child{color:#d4d9c6;font-size:15px}
+
+/* founder / why */
+.ed-founder{background:var(--paper2);padding:130px 0}
+.ed-founder-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.ed-founder figure{aspect-ratio:4/5;background:linear-gradient(160deg,#c9c2ac,#a89f86);position:relative;display:grid;place-items:center}
+.ed-founder figure span{font-size:120px;font-weight:900;letter-spacing:-.08em;color:rgba(24,26,23,.18)}
+.ed-founder figcaption{position:absolute;left:18px;bottom:16px;font-size:12px;font-weight:600}
+.ed-founder h2{font-size:clamp(54px,7vw,104px);margin:22px 0 32px}
+.ed-founder p:not(.eyebrow){font-size:19px;color:var(--muted);max-width:520px;line-height:1.45}
+.text-link{display:inline-flex;gap:10px;align-items:center;margin-top:32px;font-weight:700;border-bottom:1px solid var(--ink);padding-bottom:4px}
+.scribble{position:relative;display:inline-block}
+.scribble svg{position:absolute;left:-4%;bottom:-8px;width:108%;height:20px;fill:none;stroke:var(--rust);stroke-width:3;stroke-linecap:round}
+
+/* faq */
+.hx-faq{padding:140px 0;display:grid;grid-template-columns:.8fr 1.4fr;gap:80px}
+.hx-faq-head h2{font-size:clamp(44px,5.4vw,78px);margin:22px 0 28px}
+.hx-faq-head p:not(.eyebrow){color:var(--muted);font-size:17px}
+.hx-faq-head a{border-bottom:1px solid var(--ink);color:var(--ink)}
+details.hx-faq-item{border-top:1px solid var(--ink)}
+details.hx-faq-item:last-child{border-bottom:1px solid var(--ink)}
+.hx-faq-item summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;cursor:pointer;font-weight:720;font-size:19px;letter-spacing:-.025em;list-style:none}
+.hx-faq-item summary::-webkit-details-marker{display:none}
+.hx-faq-item summary i{position:relative;width:16px;height:16px;flex:none}
+.hx-faq-item summary i:before,.hx-faq-item summary i:after{content:"";position:absolute;background:var(--ink);inset:7px 0 auto 0;height:2px;transition:.2s}
+.hx-faq-item summary i:after{transform:rotate(90deg)}
+.hx-faq-item[open] summary i:after{transform:rotate(0)}
+.hx-faq-item div{padding:0 40px 26px 0;color:var(--muted);max-width:620px}
+
+/* invitation */
+.re-invitation{background:var(--lime);padding:120px 0;border-top:1px solid var(--ink)}
+.re-invitation .shell{display:flex;justify-content:space-between;align-items:flex-end;gap:48px;flex-wrap:wrap}
+.re-invitation h2{font-size:clamp(60px,9vw,138px);line-height:.86;letter-spacing:-.07em;font-weight:900}
+.re-invitation .hx-actions{flex-direction:column;align-items:flex-end;gap:18px}
+.re-invitation p{font-size:18px;max-width:340px;text-align:right}
+
+/* footer */
+footer{padding:64px 0 24px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px}
+.foot-grid .wordmark{font-size:42px}
+.foot-grid p{color:var(--muted);margin-top:14px;font-size:15px}
+.foot-grid h4{font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+.foot-grid li{margin-bottom:8px;font-size:15px}
+.foot-grid li a:hover{text-decoration:underline}
+.foot-bottom{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);display:flex;justify-content:space-between}
+.foot-big{font-size:clamp(60px,14.5vw,230px);font-weight:900;letter-spacing:-.08em;line-height:.8;margin-top:36px;color:var(--ink);overflow:hidden;white-space:nowrap}
+.foot-big span{color:var(--rust)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+@media(max-width:960px){
+ .menu-toggle{display:block}
+ .mast nav{display:none;position:absolute;top:96px;left:0;right:0;background:var(--lime);flex-direction:column;align-items:flex-start;padding:24px;gap:18px;border-bottom:1px solid var(--ink)}
+ .mast nav.open{display:flex}
+ .ed-cover{grid-template-columns:1fr}
+ .re-section-head,.hx-proof-grid,.ed-founder-grid,.hx-faq{grid-template-columns:1fr}
+ .re-section-head p:not(.eyebrow){justify-self:start;margin-top:20px}
+ .re-service{grid-template-columns:50px 1fr;gap:12px 16px}
+ .re-service p{grid-column:2}.re-service .go{display:none}
+ .tiers{grid-template-columns:1fr}.tier{border-right:0;border-bottom:1px solid var(--ink)}
+ .hx-steps{grid-template-columns:1fr 1fr;row-gap:44px}
+ .stats{grid-template-columns:1fr}
+ .hx-hero-side{align-items:flex-start}.hx-hero-proof{text-align:left}
+ .hx-quote-side{border-left:0;padding-left:0}
+ .foot-grid{grid-template-columns:1fr}
+ .re-invitation p{text-align:left}.re-invitation .hx-actions{align-items:flex-start}
+}
+@media(max-width:560px){.hx-steps{grid-template-columns:1fr}.nav-inner{height:72px}.mast nav{top:72px}.hx-actions{flex-wrap:wrap}}
+</style>
+</head>
+<body id="top">
+
+<header class="mast">
+ <div class="shell nav-inner">
+  <a class="wordmark" href="#top" aria-label="CollabStudio home">CollabStudio.</a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu +</button>
+  <nav id="main-nav" aria-label="Main navigation">
+   <a href="#services">Services</a>
+   <a href="#packages">Packages</a>
+   <a href="#process">Process</a>
+   <a href="#faq">FAQ</a>
+   <a href="#contact" class="nav-contact">Let’s talk</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="ed-opening">
+ <div class="shell">
+  <div class="ed-issue-line"><p>WEBSITES &amp; PAID ADS / FOR LOCAL BUSINESSES</p></div>
+  <h1>SITE &amp; ADS<br>STUDIO<span class="dot">.</span></h1>
+  <div class="ed-hero-lede">
+   <p>We build your website, then run the ads that fill it with customers. Three affordable packages, priced around your ad budget.</p>
+   <div class="hx-hero-side">
+    <div class="hx-actions">
+     <a class="hx-btn" href="#packages">See packages <svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+     <a class="hx-btn-ghost" href="#contact">Free ad audit</a>
+    </div>
+    <p class="hx-hero-proof"><span class="q">“Calls doubled in six weeks.”</span><span>Sample client, local services</span></p>
+   </div>
+  </div>
+
+  <a class="ed-cover" href="#packages" style="margin-top:56px">
+   <div class="ed-stage">
+    <div>
+     <div class="monitor"><div class="scr">
+      <div><b>Find your<br>people. <i>Fill<br>your week.</i></b><small>A fast, clear website with ads pointed straight at it.</small><span class="pill">Book a call ↗</span></div>
+      <div class="ph"></div>
+     </div></div>
+     <div class="monitor-foot"></div>
+    </div>
+   </div>
+   <div class="ed-cover-detail">
+    <p class="eyebrow">Featured package</p>
+    <h2>THE <em>Growth plan.</em></h2>
+    <p class="ed-cover-lede">A custom website plus Google and Meta ads, managed monthly, with a report you can actually read.</p>
+    <div class="ed-cover-note"><span>From $1,500 ad spend</span><span class="ico"><svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span></div>
+   </div>
+  </a>
+  <div class="ed-cover-caption"><p>Sample project / Local services, Southern California</p><a href="#services">Explore the services ↓</a></div>
+ </div>
+</section>
+
+<section class="mo-strip" aria-hidden="true">
+ <svg viewBox="0 0 1440 370" preserveAspectRatio="xMidYMax meet">
+  <path class="ln soft" d="M120 36H1320M120 30v12M350 30v12M570 30v12M810 30v12M1040 30v12M1320 30v12"/>
+  <text x="1180" y="24" class="lbl" text-anchor="middle" style="fill:var(--lime);opacity:1">YOUR BUSINESS</text>
+  <circle class="ln" cx="236" cy="84" r="24"/>
+  <path class="ln" d="M120 300V150H1040"/><path class="ln soft" d="M120 158H1040"/>
+  <path class="ln" d="M350 150V300M570 150V300M810 150V300"/>
+  <g class="ln"><rect x="170" y="160" width="130" height="22"/><rect x="134" y="206" width="202" height="94"/><rect x="217" y="232" width="36" height="68"/></g>
+  <g class="ln"><rect x="398" y="160" width="124" height="22"/><rect x="364" y="206" width="192" height="94"/><rect x="442" y="232" width="36" height="68"/></g>
+  <g class="ln"><rect x="622" y="160" width="134" height="22"/><rect x="584" y="206" width="212" height="94"/><rect x="672" y="232" width="36" height="68"/></g>
+  <g class="ln"><rect x="860" y="160" width="130" height="22"/><rect x="824" y="206" width="202" height="94"/><rect x="907" y="232" width="36" height="68"/></g>
+  <text x="235" y="352" class="lbl" text-anchor="middle">SEARCH</text><text x="460" y="352" class="lbl" text-anchor="middle">SOCIAL</text><text x="690" y="352" class="lbl" text-anchor="middle">MAPS</text><text x="925" y="352" class="lbl" text-anchor="middle">RETARGET</text>
+  <rect class="fill" x="1040" y="130" width="280" height="170"/><rect class="fill" x="1110" y="58" width="140" height="72"/>
+  <path class="ln" style="stroke-width:2.4" d="M1040 300V130H1110V58H1250V130H1320V300"/>
+  <text x="1180" y="104" class="sign" text-anchor="middle">CollabStudio.</text>
+  <rect class="ln stroke-ink" x="1060" y="196" width="240" height="104"/><rect class="ln stroke-ink" x="1162" y="226" width="36" height="74"/>
+  <text x="1180" y="352" class="lbl" text-anchor="middle" style="fill:var(--lime);opacity:1">YOU</text>
+  <path class="ln" d="M40 300H1400"/>
+ </svg>
+</section>
+
+<section class="hx-proof">
+ <div class="shell hx-proof-grid rv">
+  <div class="hx-proof-head"><p class="eyebrow">Results</p><h2>THE <br><em>numbers.</em></h2></div>
+  <figure class="hx-quote">
+   <blockquote><p>We’d been burned by agencies that took a big retainer and sent a PDF. Here the site went live in three weeks, the ads were running the same month, and <mark>I can see exactly what each dollar brought in.</mark></p></blockquote>
+   <figcaption><strong>Sample testimonial</strong><span>Replace with a real client quote</span></figcaption>
+  </figure>
+  <div class="hx-quote-side"><figure class="hx-quote"><blockquote><p>“Clear pricing. No surprises.”</p></blockquote><figcaption><strong>Placeholder review</strong><span>Google review</span></figcaption></figure></div>
+ </div>
+ <div class="shell stats rv">
+  <div><strong>3 wks</strong><span>Typical time from kickoff to a live website</span></div>
+  <div><strong>$0</strong><span>Long-term contracts. Cancel any month</span></div>
+  <div><strong>100%</strong><span>Of ad spend goes to the ad platforms, never to us</span></div>
+ </div>
+</section>
+
+<section class="hx-statement">
+ <div class="shell rv">
+  <p class="eyebrow">The studio</p>
+  <p class="hx-statement-text">One small team that designs your website, writes your ads, and watches the numbers, <em>so you can get back to running the business.</em></p>
+ </div>
+</section>
+
+<section class="shell re-services" id="services">
+ <div class="re-section-head rv"><p class="eyebrow">What we do</p><h2>SERVICES.</h2><p>Everything between a click and a booked customer, handled by one team instead of four vendors.</p></div>
+ <div class="re-service-list rv">
+  <a class="re-service" href="#packages"><span class="re-index">01</span><h3>Website design &amp; build</h3><p>A fast, mobile-first site built to turn visitors into calls and bookings, with hosting and updates included.</p><span class="go"><svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
+  <a class="re-service" href="#packages"><span class="re-index">02</span><h3>Google &amp; Meta ads</h3><p>Search, Maps, Facebook and Instagram campaigns built around the customers you want more of.</p><span class="go"><svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
+  <a class="re-service" href="#packages"><span class="re-index">03</span><h3>Landing pages &amp; tracking</h3><p>Dedicated pages for each campaign, with call and form tracking so every lead has a source.</p><span class="go"><svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
+  <a class="re-service" href="#packages"><span class="re-index">04</span><h3>Local SEO</h3><p>Google Business Profile, reviews, and on-page basics so you show up when people nearby search.</p><span class="go"><svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
+  <a class="re-service" href="#packages"><span class="re-index">05</span><h3>Reporting</h3><p>A one-page monthly report in plain English: spend, leads, cost per lead, and what we’re changing next.</p><span class="go"><svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span></a>
+ </div>
+</section>
+
+<section class="shell pricing" id="packages">
+ <div class="re-section-head rv"><p class="eyebrow">Packages</p><h2>THREE <br><em>simple plans.</em></h2><p>Pick the plan that matches your monthly ad budget. Each includes a website build and ongoing ad management.</p></div>
+ <div class="tiers rv">
+  <article class="tier">
+   <span class="n">01</span><h3>Starter</h3>
+   <p class="for">One service, one area. Get found and start getting calls.</p>
+   <div class="cap"><small>Minimum ad spend</small><strong>$500<span>/mo</span></strong></div>
+   <p class="fee">$1,000 setup · $349/mo management</p>
+   <ul><li>5-page custom website</li><li>1 ad platform (Google or Meta)</li><li>Call &amp; form tracking</li><li>Google Business Profile setup</li><li>Monthly one-page report</li></ul>
+   <a class="hx-btn" href="#contact">Start small <svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+  </article>
+  <article class="tier feat">
+   <span class="tag">Most popular</span>
+   <span class="n">02</span><h3>Growth</h3>
+   <p class="for">For businesses ready to compete for the best local searches.</p>
+   <div class="cap"><small>Minimum ad spend</small><strong>$1,500<span>/mo</span></strong></div>
+   <p class="fee">$1,000 setup · $599/mo management</p>
+   <ul><li>Up to 10-page custom website</li><li>Google + Meta ads together</li><li>Dedicated landing pages</li><li>Retargeting &amp; ad creative</li><li>Local SEO basics</li><li>Monthly report + strategy call</li></ul>
+   <a class="hx-btn" href="#contact">Choose Growth <svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+  </article>
+  <article class="tier">
+   <span class="n">03</span><h3>Scale</h3>
+   <p class="for">Multiple services or locations, with weekly attention.</p>
+   <div class="cap"><small>Minimum ad spend</small><strong>$3,500<span>/mo</span></strong></div>
+   <p class="fee">$1,000 setup · $999/mo management</p>
+   <ul><li>Up to 20-page website, multi-location</li><li>Google, Meta &amp; Maps campaigns</li><li>A/B testing on pages and ads</li><li>Video &amp; image ad creative</li><li>Full local SEO program</li><li>Weekly check-ins, priority support</li></ul>
+   <a class="hx-btn" href="#contact">Go big <svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+  </article>
+ </div>
+ <p class="price-note rv">Ad spend is paid directly to Google and Meta from your own ad account; it is separate from our fees. Prices shown are placeholders to edit before launch.</p>
+</section>
+
+<section class="hx-process" id="process">
+ <div class="shell">
+  <div class="re-section-head rv"><p class="eyebrow">Process</p><h2>HOW A PROJECT<br><em>works.</em></h2><p>Four steps, with a written scope and price before any work starts.</p></div>
+  <ol class="hx-steps rv">
+   <li class="hx-step"><span class="hx-step-n">01</span><h3>Talk it through</h3><p class="hx-step-meta">A 20-minute call</p><p>Your business, your best customers, and your monthly ad budget.</p></li>
+   <li class="hx-step"><span class="hx-step-n">02</span><h3>Pick a plan</h3><p class="hx-step-meta">Agreed in writing</p><p>We match you to a package, so scope and price are clear up front.</p></li>
+   <li class="hx-step"><span class="hx-step-n">03</span><h3>Build &amp; launch</h3><p class="hx-step-meta">About three weeks</p><p>We design the site and set up tracking, then launch your first campaigns.</p></li>
+   <li class="hx-step"><span class="hx-step-n">04</span><h3>Optimize monthly</h3><p class="hx-step-meta">Ongoing</p><p>We tune the ads, report on results, and grow spend only when it’s paying off.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="ed-founder">
+ <div class="shell ed-founder-grid rv">
+  <figure><span>BL</span><figcaption>Your point of contact</figcaption></figure>
+  <div>
+   <p class="eyebrow">Why us</p>
+   <h2>NO <br><em class="scribble">retainers.<svg viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M2 12 C40 2 70 18 110 8 S170 6 198 11"/></svg></em></h2>
+   <p>Big agencies hide behind long contracts. We keep it simple: month-to-month, transparent fees, and a real person who answers your messages. If the ads aren’t earning their keep, we’ll tell you.</p>
+   <a class="text-link" href="#contact">Book a free ad audit <svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+  </div>
+ </div>
+</section>
+
+<section class="shell hx-faq" id="faq">
+ <div class="hx-faq-head rv"><p class="eyebrow">FAQ</p><h2>QUESTIONS,<br><em>answered.</em></h2><p>Anything else? <a href="#contact">Ask us directly</a>.</p></div>
+ <div class="hx-faq-list rv">
+  <details class="hx-faq-item"><summary><span>Why is there a minimum ad spend?</span><i></i></summary><div><p>Ads need enough budget to gather data and reach people consistently. Below the minimum, results are too slow and too noisy to optimize, so we’d rather be honest than take your money.</p></div></details>
+  <details class="hx-faq-item"><summary><span>Do your fees include the ad spend?</span><i></i></summary><div><p>No. Ad spend goes directly from your card to Google and Meta. Our setup and management fees are separate and listed on each plan.</p></div></details>
+  <details class="hx-faq-item"><summary><span>Can I change plans later?</span><i></i></summary><div><p>Yes. Move up when your budget grows, or down if you need to. Changes take effect the next month.</p></div></details>
+  <details class="hx-faq-item"><summary><span>Is there a contract?</span><i></i></summary><div><p>No long-term contract. Plans are month-to-month, and the website is yours to keep.</p></div></details>
+  <details class="hx-faq-item"><summary><span>How long until the ads run?</span><i></i></summary><div><p>Most clients are live within three to four weeks of kickoff, once the site and tracking are ready.</p></div></details>
+  <details class="hx-faq-item"><summary><span>Do I own my website and ad accounts?</span><i></i></summary><div><p>Always. Your domain, website and ad accounts are in your name.</p></div></details>
+ </div>
+</section>
+
+<section class="re-invitation" id="contact">
+ <div class="shell">
+  <h2>LET’S <br><em style="font-family:Fraunces,serif;font-style:italic;font-weight:450;letter-spacing:-.04em">talk.</em></h2>
+  <div class="hx-actions">
+   <p>Tell us about your business and your budget. We’ll reply within one business day.</p>
+   <a class="hx-btn" href="mailto:hello@yourdomain.com">hello@yourdomain.com <svg class="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="shell">
+  <div class="foot-grid">
+   <div><a class="wordmark" href="#top">CollabStudio.</a><p>Websites &amp; ads for local businesses.</p></div>
+   <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></li><li>(555) 000-0000</li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 CollabStudio</span><span>Privacy</span></div>
+  <div class="foot-big">CollabStudio<span>.</span></div>
+ </div>
+</footer>
+
+<script>
+const t=document.querySelector('.menu-toggle'),n=document.getElementById('main-nav');
+t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+n.addEventListener('click',e=>{if(e.target.tagName==='A')n.classList.remove('open')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
